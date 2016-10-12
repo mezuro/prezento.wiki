@@ -32,7 +32,7 @@ fi
 exit $ret
 ```
 
-Notice it uses `drive upload` command. Which needs to get configured by creating a folder `.gdrive` at the root user home and placing inside it the following files:
+Notice it uses `drive upload` command. Which you can get from https://github.com/prasmussen/gdrive#downloads. This needs to get configured by creating a folder `.gdrive` at the root user home and placing inside it the following files:
 
 * `config.json` holding the client_id and secret_id for the google account
 
