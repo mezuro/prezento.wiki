@@ -20,7 +20,7 @@ done
 
 if (cd "$dest_dir" && tar czf "backup.tar.gz" *.sql); then
     rm $dest_dir/*.sql
-    if ! drive upload --title "mezuro-db-backup-$now.tar.gz" -f "$dest_dir/backup.tar.gz"; then
+    if ! drive upload --name "mezuro-db-backup-$now.tar.gz" "$dest_dir/backup.tar.gz"; then
         echo "ERROR: FAILED TO UPLOAD BACKUP!!!!"
         ret=1
     fi
